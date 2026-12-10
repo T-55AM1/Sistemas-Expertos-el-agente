@@ -1,0 +1,7 @@
+# Base de ejemplo: reglas y hechos (una oración por línea; # = comentario)
+Si hace buen clima entonces salgo temprano
+Si salgo temprano y no hay trafico entonces llego a tiempo
+Si llego a tiempo entonces voy a trabajar
+Si llueve entonces hay trafico
+hace buen clima
+no hay trafico
