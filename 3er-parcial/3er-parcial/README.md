@@ -1,6 +1,6 @@
 # Sistema experto – 3er parcial
 
-Evidencia de progreso de sistema experto favor de usar cuenta instituional: https://drive.google.com/drive/folders/1R-1EWFewcmxpUZ1XDCygaQ00fw0REnkm?usp=sharing 
+Evidencia de progreso de sistema experto (favor de usar cuenta instituional): https://drive.google.com/drive/folders/1R-1EWFewcmxpUZ1XDCygaQ00fw0REnkm?usp=sharing 
 
 Extiende el motor del 2do parcial (`El_Token_V5_1.py`: tokenizador de español → lógica proposicional + árbol semántico) con:
 
